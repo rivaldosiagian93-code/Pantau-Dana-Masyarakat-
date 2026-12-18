@@ -98,8 +98,8 @@ label{display:block;margin:13px 0 6px;font-weight:650}dialog input:not([type=che
 dialog{width:min(470px,94vw);max-height:88vh;padding:24px;border:1px solid var(--border);border-radius:18px;background:var(--surface);color:var(--foreground);box-shadow:var(--shadow-lg)}
 dialog[open]{animation:enter .25s both}dialog::backdrop{background:rgba(5,12,25,.72);backdrop-filter:blur(4px)}
 #toast{position:fixed;right:22px;bottom:22px;z-index:100;display:none;padding:14px 20px;border-radius:10px;background:var(--surface-elevated);color:var(--foreground);border:1px solid var(--border)}
-.cover{height:145px;margin-bottom:12px;overflow:hidden;border-radius:12px;background:var(--surface-elevated)}
-.cover svg,.cover img{width:100%;height:100%;object-fit:cover}.mobile{display:none}footer{padding:20px;text-align:center;color:var(--muted);font-size:12px}
+.cover{position:relative;height:145px;margin-bottom:12px;overflow:hidden;border-radius:12px;background:var(--surface-elevated)}
+.cover svg,.cover img{display:block;width:100%;height:100%;object-fit:cover}.cover-caption{position:absolute;right:8px;bottom:8px;padding:5px 8px;border:1px solid rgba(238,241,246,.2);border-radius:8px;background:rgba(5,12,25,.78);color:#EEF1F6;font-size:10px;line-height:1.35;text-decoration:none}.cover-caption:hover,.cover-caption:focus-visible{background:var(--surface-active);color:#EEF1F6;text-decoration:underline}.mobile{display:none}footer{padding:20px;text-align:center;color:var(--muted);font-size:12px}
 .chart{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.donut{width:150px;height:150px;display:grid;place-items:center;border-radius:50%}.donut b{width:108px;height:108px;display:grid;place-items:center;border-radius:50%;background:var(--surface);font-size:20px}
 .command-palette{position:fixed;inset:0;z-index:80;display:none;place-items:start center;padding-top:12vh;background:rgba(5,12,25,.72);backdrop-filter:blur(5px)}
 .command-palette.open{display:grid}.command-box{width:min(560px,92vw);padding:10px;border:1px solid var(--border);border-radius:16px;background:var(--surface);box-shadow:var(--shadow-lg)}
