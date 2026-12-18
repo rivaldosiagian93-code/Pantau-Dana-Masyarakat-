@@ -1,7 +1,7 @@
 (function () {
   const storageKey = 'pantaudana-theme';
   const saved = localStorage.getItem(storageKey);
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const applyDefault = saved || 'dark';
   const apply = (theme) => {
     document.documentElement.dataset.theme = theme;
     const button = document.querySelector('#theme-toggle');
@@ -11,7 +11,7 @@
     }
   };
 
-  apply(saved || (prefersDark ? 'dark' : 'light'));
+  apply(applyDefault);
 
   document.addEventListener('DOMContentLoaded', () => {
     const button = document.querySelector('#theme-toggle');
