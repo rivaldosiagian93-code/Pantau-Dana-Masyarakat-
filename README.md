@@ -52,7 +52,7 @@ Foto disimpan lokal di `assets/images/projects/` agar tetap tampil saat situs di
 | `drainage-hopeland.jpg` | Referensi saluran drainase | [Drainage canal at Hopeland Road, Western Australia (02)](https://commons.wikimedia.org/wiki/File:Drainage_canal_at_Hopeland_Road,_Western_Australia,_August_2021_02.jpg), foto oleh Calistemon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `puskesmas-sruweng.jpg` | Referensi fasilitas kesehatan | [Puskesmas Sruweng Kebumen](https://commons.wikimedia.org/wiki/File:Puskesmas_Sruweng_Kebumen.jpg), foto oleh SATELIT BM9 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-Foto disimpan sebagai berkas terpisah tanpa retouching. Foto drainase menggunakan thumbnail 960 px yang disediakan Commons. Kartu proyek menautkan kembali ke halaman kredit dan lisensi sumber. Nama lokasi pada sumber dicantumkan agar foto tidak disalahartikan sebagai dokumentasi Desa Sukamaju.
+Foto disimpan sebagai berkas terpisah tanpa retouching. Foto drainase dan Puskesmas menggunakan thumbnail 960 px yang disediakan Commons agar ukuran unduhan lebih ringan. Kartu proyek menautkan kembali ke halaman kredit dan lisensi sumber. Nama lokasi pada sumber dicantumkan agar foto tidak disalahartikan sebagai dokumentasi Desa Sukamaju.
 
 ## Deployment Vercel
 
