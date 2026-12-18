@@ -1,0 +1,64 @@
+:root{--green:#059669;--forest:#064e3b;--ink:#17352d;--muted:#71847a;--line:#e2ebe5;--bg:#f5f8f6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,system-ui,sans-serif}button,input,select,textarea{font:inherit;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:white;color:inherit}button{cursor:pointer;transition:transform .18s,background .18s,box-shadow .18s}button:hover{box-shadow:0 5px 15px #064e3b15;transform:translateY(-1px)}button:active{transform:scale(.97)}:focus-visible{outline:3px solid #10b98188;outline-offset:2px}.primary{background:var(--green);color:white;border-color:var(--green);font-weight:650}.layout{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}aside{background:white;border-right:1px solid var(--line);padding:26px 18px;position:sticky;top:0;height:100vh;overflow:auto}.logo{font-size:25px;font-weight:850;letter-spacing:-1px;color:var(--forest)}.logo span{color:var(--green)}small,.muted{color:var(--muted);font-size:12px}nav{margin-top:30px;display:grid;gap:5px}nav button{text-align:left;border:0;background:transparent}nav .active{background:#e4f5eb;color:#047857;font-weight:700}header{background:white;border-bottom:1px solid var(--line);padding:16px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}main{padding:28px;max-width:1500px;margin:auto;animation:enter .35s both}h1,h2,h3,p{margin:0}h2{font-size:25px;letter-spacing:-.7px}h3{font-size:16px}.section{margin-top:22px}.hero{padding:32px;border-radius:20px;background:radial-gradient(circle at 90% 20%,#ffffff18 0 16%,transparent 16% 24%,#ffffff0d 24% 33%,transparent 33%),linear-gradient(120deg,#064e3b,#047857);color:white}.hero h1{font-size:clamp(27px,4vw,42px);letter-spacing:-1.4px;line-height:1.2;margin:12px 0}.hero p{color:#d1fae5;max-width:550px;line-height:1.7}.hero button{margin-top:20px;color:#047857;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 3px 14px #123a2807;animation:enter .4s both}.card:hover{box-shadow:0 8px 24px #123a2810}.metric{font-size:26px;font-weight:800;letter-spacing:-1px;margin:12px 0 6px}.symbol{display:grid;place-items:center;width:42px;height:42px;background:#e4f5eb;color:var(--green);border-radius:11px;font-size:22px;margin-bottom:12px}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.bar{height:8px;background:#e8efeb;border-radius:8px;overflow:hidden;margin:7px 0 14px}.bar i{display:block;height:100%;background:var(--green);border-radius:8px;transform-origin:left;animation:grow .8s both}.tag{display:inline-block;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;background:#e4f5eb;color:#047857}.warning,.notice{padding:13px;border-radius:10px;background:#fff4df;color:#925b10;line-height:1.6}.notice{background:#e4f5eb;color:#246649}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line)}th{background:#f4f8f5;font-size:12px;color:var(--muted)}tr:hover td{background:#f8fcf9}label{display:block;font-weight:650;margin:13px 0 6px}dialog{border:0;border-radius:18px;padding:24px;width:min(470px,94vw);max-height:88vh;box-shadow:0 25px 70px #0003}dialog[open]{animation:enter .25s both}dialog::backdrop{background:#063e3177;backdrop-filter:blur(4px)}dialog input:not([type=checkbox]),dialog select,dialog textarea{width:100%}#toast{position:fixed;bottom:22px;right:22px;background:var(--forest);color:white;padding:14px 20px;border-radius:10px;display:none;z-index:100}.cover{height:145px;border-radius:10px;background:#dceee0;overflow:hidden;margin-bottom:12px}.cover svg,.cover img{width:100%;height:100%;object-fit:cover}.mobile{display:none}footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}.chart{display:flex;align-items:center;gap:25px;flex-wrap:wrap}.donut{width:150px;height:150px;border-radius:50%;display:grid;place-items:center}.donut b{background:white;width:108px;height:108px;border-radius:50%;display:grid;place-items:center;font-size:22px}@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(max-width:760px){.layout{display:block}aside{display:none}main{padding:15px}header{padding:12px}.grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.card{padding:14px}.metric{font-size:21px}.hero{padding:23px}.mobile{display:flex;position:sticky;bottom:0;overflow:auto;background:white;border-top:1px solid var(--line);padding:6px;z-index:5}.mobile button{flex:1;white-space:nowrap;font-size:11px;border:0;padding:10px 7px}.mobile .active{background:#e4f5eb;color:#047857}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.theme-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 30;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--forest);
+  color: white;
+  border: 1px solid #ffffff33;
+  box-shadow: 0 8px 28px #063e314d;
+  font-size: 20px;
+}
+
+:root[data-theme="dark"] {
+  --ink: #dff7ed;
+  --muted: #9fb7ac;
+  --line: #275348;
+  --bg: #0b1f19;
+}
+
+:root[data-theme="dark"] body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] aside,
+:root[data-theme="dark"] header,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] button,
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] dialog,
+:root[data-theme="dark"] .mobile,
+:root[data-theme="dark"] .donut b {
+  background: #102b23;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] tr:hover td {
+  background: #16352b;
+}
+
+:root[data-theme="dark"] .primary,
+:root[data-theme="dark"] .theme-toggle {
+  background: var(--green);
+  color: white;
+}
+
+@media(max-width:760px) {
+  .theme-toggle {
+    bottom: 64px;
+    right: 12px;
+  }
+}

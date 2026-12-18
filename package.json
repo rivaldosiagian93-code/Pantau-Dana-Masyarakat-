@@ -1,0 +1,10 @@
+{
+  "name": "pantaudana-smart-village",
+  "private": true,
+  "version": "4.0.0",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/build-vercel.js"
+  }
+}
